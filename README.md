@@ -3,7 +3,7 @@
 TypeScript client for the [Railor](https://www.railor.xyz) API. Compare what actually arrives through each provider, check routes and eligibility, evaluate payments under your policy, and verify webhooks. Zero runtime dependencies; works on Node 18+, Bun, Deno and edge runtimes.
 
 ```bash
-npm install github:Railor-org/railor-typescript#main
+npm install https://github.com/Railor-org/railor-typescript/releases/download/v0.2.0/railor-sdk-0.2.0.tgz
 ```
 
 ## Quick start
